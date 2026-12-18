@@ -1,0 +1,21 @@
+DAY 5 - TASK 3: AFTER INVENTORY
+
+Note: Reference-based sample. Expected hardware details after RAM reseating.
+
+1. RAM MODULES
+- RAM Slot 1: 4 GB DDR4
+- RAM Slot 2: 4 GB DDR4
+- Total RAM: 8 GB
+- Speed: 3200 MHz
+
+2. STORAGE
+- Model: SK hynix BC711 NVMe 512GB
+- Type: SSD
+- Bus: NVMe
+
+3. CPU
+- Intel Core i5-11260H
+
+4. GPU
+- Intel UHD Graphics
+- NVIDIA GeForce RTX 3050 Laptop GPU

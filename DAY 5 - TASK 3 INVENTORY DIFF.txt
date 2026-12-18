@@ -1,0 +1,24 @@
+DAY 5 - TASK 3: INVENTORY DIFF
+
+Comparison: Before Inventory vs After Inventory
+
+1. RAM
+Before: 8 GB DDR4 (2 × 4 GB)
+After: 8 GB DDR4 (2 × 4 GB)
+Status: No change
+
+2. Storage
+Before: SK hynix BC711 NVMe 512 GB SSD
+After: SK hynix BC711 NVMe 512 GB SSD
+Status: No change
+
+3. CPU
+Before: Intel Core i5-11260H
+After: Intel Core i5-11260H
+Status: No change
+
+4. GPU
+Before: Intel UHD Graphics + NVIDIA GeForce RTX 3050 Laptop GPU
+After: Intel UHD Graphics + NVIDIA GeForce RTX 3050 Laptop GPU
+Status: No change
+

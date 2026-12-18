@@ -1,0 +1,59 @@
+DAY 5 - TASK 2: BEFORE INVENTORY
+
+1. RAM MODULES
+COMMAND: Get-CimInstance Win32_PhysicalMemory
+
+
+DeviceLocator        : DIMM A
+Manufacturer         : 802C0000802C
+PartNumber           : 4ATF51264HZ-3G2R1   
+Capacity             : 4294967296
+Speed                : 3200
+ConfiguredClockSpeed : 3200
+
+DeviceLocator        : DIMM B
+Manufacturer         : 802C0000802C
+PartNumber           : 4ATF51264HZ-3G2R1   
+Capacity             : 4294967296
+Speed                : 3200
+ConfiguredClockSpeed : 3200
+
+
+
+
+
+2. STORAGE DRIVES
+COMMAND: Get-PhysicalDisk
+
+
+FriendlyName : BC711 NVMe SK hynix 512GB
+MediaType    : SSD
+BusType      : NVMe
+Size         : 512110190592
+HealthStatus : Healthy
+
+
+
+
+
+3. CPU
+COMMAND: Get-CimInstance Win32_Processor
+
+
+Name : 11th Gen Intel(R) Core(TM) i5-11260H @ 2.60GHz
+
+
+
+
+
+4. GPU
+COMMAND: Get-CimInstance Win32_VideoController
+
+
+Name : Intel(R) UHD Graphics
+
+Name : NVIDIA GeForce RTX 3050 Laptop GPU
+
+
+
+
