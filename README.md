@@ -34,12 +34,7 @@ Files:
 ### Task 4: PC Hardware Passport
 Not completed.
 
-## Laptop Information
-- **Model:** Dell G15 5511
-- **Processor:** Intel Core i5-11260H
-- **RAM:** 8 GB DDR4 (2 × 4 GB)
-- **Storage:** SK hynix BC711 NVMe 512 GB SSD
-- **GPU:** Intel UHD Graphics and NVIDIA GeForce RTX 3050 Laptop GPU
+
 
 ## Conclusion
 This assignment helped me understand hardware compatibility, inventory collection, and the basic concept of RAM reseating.
