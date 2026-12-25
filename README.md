@@ -32,9 +32,11 @@ Files:
 **Note:** These are reference-based examples. Physical RAM reseating was not performed.
 
 ### Task 4: PC Hardware Passport
-Not completed.
+Created a PC Hardware Passport PDF using a fictional college lab desktop configuration.
 
+**File:** `pc_hardware_passport`
 
+**Note:** The PDF is a reference-based sample. Physical inspection and testing were not performed.
 
 ## Conclusion
-This assignment helped me understand hardware compatibility, inventory collection, and the basic concept of RAM reseating.
+This assignment helped me understand hardware compatibility, inventory collection, RAM reseating concepts, and PC hardware documentation.
