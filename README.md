@@ -36,7 +36,6 @@ Created a PC Hardware Passport PDF using a fictional college lab desktop configu
 
 **File:** `pc_hardware_passport`
 
-**Note:** The PDF is a reference-based sample. Physical inspection and testing were not performed.
 
 ## Conclusion
 This assignment helped me understand hardware compatibility, inventory collection, RAM reseating concepts, and PC hardware documentation.
